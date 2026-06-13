@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|c:\\users\\46290704869\\downloads\\atividade extra - asp.net core\\desenvolvimento de api de musicas\\desenvolvimento de api de musicas\\dto\\musicadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|solutionrelative:desenvolvimento de api de musicas\\dto\\musicadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|c:\\users\\46290704869\\downloads\\atividade extra - asp.net core\\desenvolvimento de api de musicas\\desenvolvimento de api de musicas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|solutionrelative:desenvolvimento de api de musicas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|c:\\users\\46290704869\\downloads\\atividade extra - asp.net core\\desenvolvimento de api de musicas\\desenvolvimento de api de musicas\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|solutionrelative:desenvolvimento de api de musicas\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|c:\\users\\46290704869\\downloads\\atividade extra - asp.net core\\desenvolvimento de api de musicas\\desenvolvimento de api de musicas\\controllers\\musicacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|solutionrelative:desenvolvimento de api de musicas\\controllers\\musicacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|c:\\users\\46290704869\\downloads\\atividade extra - asp.net core\\desenvolvimento de api de musicas\\desenvolvimento de api de musicas\\models\\musicasdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|solutionrelative:desenvolvimento de api de musicas\\models\\musicasdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|c:\\users\\46290704869\\downloads\\atividade extra - asp.net core\\desenvolvimento de api de musicas\\desenvolvimento de api de musicas\\repositories\\musicarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|solutionrelative:desenvolvimento de api de musicas\\repositories\\musicarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|c:\\users\\46290704869\\downloads\\atividade extra - asp.net core\\desenvolvimento de api de musicas\\desenvolvimento de api de musicas\\interfaces\\imusicarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|solutionrelative:desenvolvimento de api de musicas\\interfaces\\imusicarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|c:\\users\\46290704869\\downloads\\atividade extra - asp.net core\\desenvolvimento de api de musicas\\desenvolvimento de api de musicas\\models\\musicas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|solutionrelative:desenvolvimento de api de musicas\\models\\musicas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|c:\\users\\46290704869\\downloads\\atividade extra - asp.net core\\desenvolvimento de api de musicas\\desenvolvimento de api de musicas\\desenvolvimento de api de musicas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{319C1B2B-22AF-4AA3-B7F6-2C221627EB71}|Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj|solutionrelative:desenvolvimento de api de musicas\\desenvolvimento de api de musicas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MusicaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Repositories\\MusicaRepository.cs",
+              "RelativeDocumentMoniker": "Desenvolvimento de API de Musicas\\Repositories\\MusicaRepository.cs",
+              "ToolTip": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Repositories\\MusicaRepository.cs",
+              "RelativeToolTip": "Desenvolvimento de API de Musicas\\Repositories\\MusicaRepository.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:26:22.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IMusicaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Interfaces\\IMusicaRepository.cs",
+              "RelativeDocumentMoniker": "Desenvolvimento de API de Musicas\\Interfaces\\IMusicaRepository.cs",
+              "ToolTip": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Interfaces\\IMusicaRepository.cs",
+              "RelativeToolTip": "Desenvolvimento de API de Musicas\\Interfaces\\IMusicaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:25:03.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MusicaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\DTO\\MusicaDTO.cs",
+              "RelativeDocumentMoniker": "Desenvolvimento de API de Musicas\\DTO\\MusicaDTO.cs",
+              "ToolTip": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\DTO\\MusicaDTO.cs",
+              "RelativeToolTip": "Desenvolvimento de API de Musicas\\DTO\\MusicaDTO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:15:09.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Desenvolvimento de API de Musicas\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Desenvolvimento de API de Musicas\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-13T16:13:10.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MusicaController.cs",
+              "DocumentMoniker": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Controllers\\MusicaController.cs",
+              "RelativeDocumentMoniker": "Desenvolvimento de API de Musicas\\Controllers\\MusicaController.cs",
+              "ToolTip": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Controllers\\MusicaController.cs",
+              "RelativeToolTip": "Desenvolvimento de API de Musicas\\Controllers\\MusicaController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T13:45:11.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Program.cs",
+              "RelativeDocumentMoniker": "Desenvolvimento de API de Musicas\\Program.cs",
+              "ToolTip": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Program.cs",
+              "RelativeToolTip": "Desenvolvimento de API de Musicas\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T13:41:02.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Musicas.cs",
+              "DocumentMoniker": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Models\\Musicas.cs",
+              "RelativeDocumentMoniker": "Desenvolvimento de API de Musicas\\Models\\Musicas.cs",
+              "ToolTip": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Models\\Musicas.cs",
+              "RelativeToolTip": "Desenvolvimento de API de Musicas\\Models\\Musicas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T13:43:51.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MusicasDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Models\\MusicasDBContext.cs",
+              "RelativeDocumentMoniker": "Desenvolvimento de API de Musicas\\Models\\MusicasDBContext.cs",
+              "ToolTip": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Models\\MusicasDBContext.cs",
+              "RelativeToolTip": "Desenvolvimento de API de Musicas\\Models\\MusicasDBContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T14:12:46.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Desenvolvimento de API de Musicas",
+              "DocumentMoniker": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj",
+              "RelativeDocumentMoniker": "Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj",
+              "ToolTip": "C:\\Users\\46290704869\\Downloads\\Atividade Extra - ASP.Net core\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj",
+              "RelativeToolTip": "Desenvolvimento de API de Musicas\\Desenvolvimento de API de Musicas.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-13T13:47:16.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "Desenvolvimento_de_API_de_Musicas.Controllers.MusicaController",
+    "Method": "Listar",
+    "RelativePath": "api/Musica",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Desenvolvimento_de_API_de_Musicas.Controllers.MusicaController",
+    "Method": "Cadastrar",
+    "RelativePath": "api/Musica",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Desenvolvimento_de_API_de_Musicas.DTOs.MusicaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Desenvolvimento_de_API_de_Musicas.Controllers.MusicaController",
+    "Method": "BuscarPorId",
+    "RelativePath": "api/Musica/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Desenvolvimento_de_API_de_Musicas.Controllers.MusicaController",
+    "Method": "Atualizar",
+    "RelativePath": "api/Musica/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Desenvolvimento_de_API_de_Musicas.DTOs.MusicaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Desenvolvimento_de_API_de_Musicas.Controllers.MusicaController",
+    "Method": "Excluir",
+    "RelativePath": "api/Musica/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
